@@ -1,0 +1,2 @@
+(executable (name kernel) (public_name echo_kernel) (libraries jupyter-kernel))
+(install (section share) (files (kernel.json as echo/kernel.json)))
