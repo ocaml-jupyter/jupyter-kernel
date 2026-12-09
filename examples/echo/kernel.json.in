@@ -1,6 +1,6 @@
 {
  "argv": [
-  "%{bin}%/echo_kernel",
+  "%{bin}%/echo_kernel%{exe}%",
   "--connection-file",
   "{connection_file}"
  ],
