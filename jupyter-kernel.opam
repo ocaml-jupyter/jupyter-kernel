@@ -34,3 +34,4 @@ tags: [ "jupyter" "ipython" ]
 homepage: "https://github.com/ocaml-jupyter/jupyter-kernel"
 dev-repo: "git+https://github.com/ocaml-jupyter/jupyter-kernel.git"
 bug-reports: "https://github.com/ocaml-jupyter/jupyter-kernel/issues"
+substs: [ "examples/echo/kernel.json" ]
